@@ -1,0 +1,6 @@
+services:
+  eccharikkai:
+    build: .
+    container_name: eccharikkai
+    ports:
+      - "8080:80"

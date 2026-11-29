@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Eccharikkai · Tamil voice scam checker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top">
+      <div class="wrap">
+        <div class="brand">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path
+              d="M24 3 6 10v13c0 11 8 19 18 22 10-3 18-11 18-22V10z"
+              fill="#e5391f"
+            />
+            <path
+              d="M24 14v14"
+              stroke="#fff"
+              stroke-width="4.5"
+              stroke-linecap="round"
+            />
+            <circle cx="24" cy="35" r="2.8" fill="#fff" /></svg
+          ><b>எச்சரிக்கை<span>ECCHARIKKAI</span></b
+          ><span class="sp"></span
+          ><button id="big" aria-label="Larger text">A+</button>
+        </div>
+        <h1>Got a suspicious call? Just say what happened.</h1>
+        <p class="lead">
+          போன் கால், SMS எதுவானாலும் சொல்லுங்க. பத்து நொடியில் மோசடியான்னு சொல்றேன்.
+        </p>
+      </div>
+    </div>
+    <main>
+      <section class="card hero" id="start">
+        <p>என்ன நடந்தது? சொல்லுங்க.</p>
+        <div class="en">What happened? Tell me.</div>
+        <button id="orb" aria-label="பேசுங்க, speak">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <rect x="9" y="3" width="6" height="12" rx="3" fill="#fff" />
+            <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+          </svg>
+        </button>
+        <div class="en" id="lbl">தட்டிப் பேசுங்க · Tap and speak</div>
+        <div class="chips" id="chips"></div>
+        <div class="row">
+          <button class="pri" id="demo">▶ Run guided demo</button>
+        </div>
+        <div class="how">
+          <span><b>1</b>Say it</span><span><b>2</b>See the verdict</span
+          ><span><b>3</b>Call 1930</span>
+        </div>
+        <div class="note hide" id="hint"></div>
+        <details id="tp">
+          <summary>No microphone? Type what happened</summary>
+          <div class="row">
+            <input id="typed" placeholder="போலீஸ்னு சொல்லி போன் பண்ணாங்க…" /><button
+              id="send"
+              style="flex: none"
+            >
+              Check
+            </button>
+          </div>
+        </details>
+      </section>
+
+      <section class="card hide" id="heardc">
+        <div class="en">I understood</div>
+        <div class="heard" id="heard"></div>
+        <div class="row hide" id="cf">
+          <button class="pri" id="yes">சரி · Yes</button
+          ><button id="edit">மாற்று · Edit</button>
+        </div>
+      </section>
+      <section class="card hide" id="askc">
+        <h2>அவங்க இதில் எதாவது கேட்டாங்களா?</h2>
+        <div class="en">Did they ask for any of these?</div>
+        <div class="row" id="askb">
+          <button data-x="money">பணம் · Money</button
+          ><button data-x="otp">OTP / PIN</button
+          ><button data-x="remote">ஆப் · Install an app</button
+          ><button data-x="none">இல்லை · None</button>
+        </div>
+      </section>
+
+      <div id="out"></div>
+      <footer>
+        A screening aid, not a legal ruling. It runs in your browser: nothing
+        you say is stored or sent anywhere. Never share an OTP or PIN with
+        anyone.
+      </footer>
+    </main>
+    <div class="hide" id="bar">
+      <a class="btn call" href="tel:1930">📞 1930 · அழையுங்க · Call now</a>
+    </div>
+    <script src="rules.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
